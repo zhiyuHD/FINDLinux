@@ -1,0 +1,16 @@
+/bash-5.2
+/busybox-project
+/cpio_pack
+/slua-project
+slua
+init.cpio
+bash
+busybox
+init
+shell.o
+sys.o
+sys.S
+shell.c
+init.old
+a.out
+neofetch
